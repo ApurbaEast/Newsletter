@@ -1,0 +1,92 @@
+[
+  {
+    "node": "155:50",
+    "url": "https://bitdelta.com/en/markets/spot/all",
+    "label": "Explore crypto markets"
+  },
+  {
+    "node": "155:61",
+    "url": "https://x.com/bitdelta",
+    "label": ""
+  },
+  {
+    "node": "155:63",
+    "url": "https://t.me/BitDelta_Official",
+    "label": ""
+  },
+  {
+    "node": "155:65",
+    "url": "https://www.facebook.com/bitdelta/",
+    "label": ""
+  },
+  {
+    "node": "155:67",
+    "url": "https://www.instagram.com/bitdelta_com/",
+    "label": ""
+  },
+  {
+    "node": "155:69",
+    "url": "https://www.youtube.com/@Bitdelta",
+    "label": ""
+  },
+  {
+    "node": "155:71",
+    "url": "https://www.linkedin.com/company/bitdelta/",
+    "label": ""
+  },
+  {
+    "node": "155:73",
+    "url": "https://www.coingecko.com/en/exchanges/bitdelta",
+    "label": ""
+  },
+  {
+    "node": "155:75",
+    "url": "https://coinmarketcap.com/exchanges/bitdelta/",
+    "label": ""
+  },
+  {
+    "node": "155:77",
+    "url": "https://bitdelta.com/en",
+    "label": ""
+  },
+  {
+    "node": "155:99",
+    "url": "https://bitdelta.com/en/trade/spot/arpa-usdt",
+    "label": ""
+  },
+  {
+    "node": "155:102",
+    "url": "https://bitdelta.com/en/trade/spot/tlos-usdt",
+    "label": ""
+  },
+  {
+    "node": "155:105",
+    "url": "https://bitdelta.com/en/trade/spot/cere-usdt",
+    "label": ""
+  },
+  {
+    "node": "155:108",
+    "url": "https://bitdelta.com/en/trade/spot/ctc-usdt",
+    "label": ""
+  },
+  {
+    "node": "155:149",
+    "url": "https://bitdelta.com/en",
+    "label": ""
+  },
+  {
+    "node": "155:173",
+    "url": "https://x.com/bitdelta/status/2127417388350026210?s=20",
+    "label": "Read the post"
+  },
+  {
+    "node": "155:287",
+    "url": "https://help.bitdelta.com/hc/en-us",
+    "label": "Chat with us"
+  },
+  {
+    "node": "155:55 (nested anchor)",
+    "url": "mailto:support@bitdelta.com",
+    "label": "support@bitdelta.com"
+  }
+]

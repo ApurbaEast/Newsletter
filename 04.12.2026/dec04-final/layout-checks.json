@@ -1,0 +1,15 @@
+{
+  "frame": "155:32",
+  "date_badge": "27 NOVEMBER - 07 DECEMBER, 2026",
+  "tested_widths": [
+    320,
+    375,
+    393,
+    414,
+    800
+  ],
+  "html_horizontal_overflow": false,
+  "amp_horizontal_overflow": false,
+  "click_destinations_preserved": true,
+  "inbox_test": false
+}
