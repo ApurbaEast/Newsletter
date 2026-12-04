@@ -1,0 +1,24 @@
+{
+  "frame": "155:32",
+  "link_occurrences": 18,
+  "unique_links": 17,
+  "links_match_source": true,
+  "asset_files": 25,
+  "all_image_files_present": true,
+  "browser_widths_no_horizontal_overflow": [
+    320,
+    375,
+    393,
+    414,
+    600,
+    800
+  ],
+  "broken_images": 0,
+  "embedded_styles_removed_no_overflow": [
+    320,
+    375,
+    393,
+    414
+  ],
+  "actual_inbox_test": false
+}
