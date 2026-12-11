@@ -1,0 +1,77 @@
+[
+  {
+    "url": "https://bitdelta.com/en/markets/spot/all",
+    "status": 429
+  },
+  {
+    "url": "mailto:support@bitdelta.com",
+    "status": "mailbox untested"
+  },
+  {
+    "url": "https://x.com/bitdelta",
+    "status": 200,
+    "final_url": "https://x.com/bitdelta"
+  },
+  {
+    "url": "https://t.me/BitDelta_Official",
+    "status": 200,
+    "final_url": "https://t.me/BitDelta_Official"
+  },
+  {
+    "url": "https://www.facebook.com/bitdelta/",
+    "status": 200,
+    "final_url": "https://www.facebook.com/bitdelta/"
+  },
+  {
+    "url": "https://www.instagram.com/bitdelta_com/",
+    "status": 200,
+    "final_url": "https://www.instagram.com/bitdelta_com/"
+  },
+  {
+    "url": "https://www.youtube.com/@Bitdelta",
+    "status": 200,
+    "final_url": "https://www.youtube.com/@Bitdelta"
+  },
+  {
+    "url": "https://www.linkedin.com/company/bitdelta/",
+    "status": 429
+  },
+  {
+    "url": "https://www.coingecko.com/en/exchanges/bitdelta",
+    "status": 403
+  },
+  {
+    "url": "https://coinmarketcap.com/exchanges/bitdelta/",
+    "status": 200,
+    "final_url": "https://coinmarketcap.com/exchanges/bitdelta/"
+  },
+  {
+    "url": "https://bitdelta.com/en",
+    "status": 429
+  },
+  {
+    "url": "https://bitdelta.com/en/trade/spot/senso-usdt?utm_source=newsletter&utm_medium=email&utm_campaign=new_listing_newsletter&utm_content=senso",
+    "status": 429
+  },
+  {
+    "url": "https://bitdelta.com/en/trade/spot/slp-usdt?utm_source=newsletter&utm_medium=email&utm_campaign=new_listing_newsletter&utm_content=slp",
+    "status": 429
+  },
+  {
+    "url": "https://bitdelta.com/en/trade/spot/rari-usdt?utm_source=newsletter&utm_medium=email&utm_campaign=new_listing_newsletter&utm_content=rari",
+    "status": 429
+  },
+  {
+    "url": "https://bitdelta.com/en/trade/spot/twt-usdt?utm_source=newsletter&utm_medium=email&utm_campaign=new_listing_newsletter&utm_content=twt",
+    "status": 429
+  },
+  {
+    "url": "https://x.com/bitdelta/status/2128913784832229685",
+    "status": 200,
+    "final_url": "https://x.com/bitdelta/status/2128913784832229685"
+  },
+  {
+    "url": "https://help.bitdelta.com/hc/en-us",
+    "status": 403
+  }
+]
