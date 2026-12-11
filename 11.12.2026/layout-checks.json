@@ -1,0 +1,12 @@
+{
+  "tested_widths": [
+    320,
+    393,
+    800
+  ],
+  "html_and_amp_no_horizontal_overflow": true,
+  "desktop_image_vertical_center_error_px_max": 0.01,
+  "mobile_image_horizontal_center_error_px": 0,
+  "hyperlinks_and_assets_unchanged": true,
+  "inbox_send_tested": false
+}

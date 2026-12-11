@@ -1,0 +1,1044 @@
+<!doctype html>
+<html amp4email data-css-strict lang="en">
+<head>
+<meta charset="utf-8">
+<script src="https://cdn.ampproject.org/v0.js" async=""></script>
+<style amp4email-boilerplate>body{visibility:hidden}</style>
+
+
+
+<style amp-custom>
+.inline0{margin:0;padding:0;background:#f8f6f3;}
+.inline1{width:100%;max-width:600px;table-layout:fixed;background:#f8f6f3;color:#0c2945;font-family:Archivo,Arial,Helvetica,sans-serif;}
+.inline2{background:#0c2945;}
+.inline3{width:62%;padding:20px;background:#0c2945;box-sizing:border-box;}
+.inline4{}
+.inline5{display:block;width:100%;max-width:138px;}
+.inline6{height:24px;line-height:24px;font-size:1px;}
+.inline7{font-size:24px;line-height:28px;font-weight:800;color:#f8f6f3;}
+.inline8{font-size:24px;line-height:28px;font-weight:800;color:#f8f6f3;}
+.inline9{height:22px;line-height:22px;font-size:1px;}
+.inline10{}
+.inline11{width:auto;}
+.inline12{background:#f7ded0;color:#051526;font-size:10px;line-height:12px;padding:5px;}
+.inline13{width:38%;background:#0c2945 url(https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/hero.png) right center/auto 100% no-repeat;}
+.inline14{padding:0 20px;}
+.inline15{height:22px;line-height:22px;font-size:1px;}
+.inline16{}
+.inline17{margin:0 0 16px;font-size:35px;line-height:1.2;font-weight:800;line-height:1.15;}
+.inline18{margin:0 0 16px;font-size:16px;line-height:1.2;}
+.inline19{margin:0 0 16px;font-size:16px;line-height:1.2;}
+.inline20{height:23px;line-height:23px;font-size:1px;}
+.inline21{background-color:#0c2945;color:#f8f6f3;}
+.inline22{width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;}
+.inline23{padding:8px 12px;font-size:20px;line-height:21px;text-transform:uppercase;}
+.inline24{height:19px;line-height:19px;font-size:1px;}
+.inline25{padding:6px;background:#ffa674;text-align:center;font-size:16px;line-height:19px;}
+.inline26{height:19px;line-height:19px;font-size:1px;}
+.inline27{}
+.inline28{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-right:0;padding-bottom:19px;}
+.inline29{background:#0c2945;padding:15px;height:110px;}
+.inline30{width:62px;vertical-align:top;}
+.inline31{display:block;width:100%;max-width:47px;}
+.inline32{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;}
+.inline33{font-size:12px;color:#f8f6f3;}
+.inline34{font-size:12px;color:#ff8e8e;}
+.inline35{margin:0 0 16px;font-size:9px;line-height:1.2;color:#e4e2de;margin:12px 0 0;}
+.inline36{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-left:0;padding-bottom:19px;}
+.inline37{background:#0c2945;padding:15px;height:110px;}
+.inline38{width:62px;vertical-align:top;}
+.inline39{display:block;width:100%;max-width:47px;}
+.inline40{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;}
+.inline41{font-size:12px;color:#f8f6f3;}
+.inline42{font-size:12px;color:#ff8e8e;}
+.inline43{margin:0 0 16px;font-size:9px;line-height:1.2;color:#e4e2de;margin:12px 0 0;}
+.inline44{}
+.inline45{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-right:0;padding-bottom:19px;}
+.inline46{background:#0c2945;padding:15px;height:110px;}
+.inline47{width:62px;vertical-align:top;}
+.inline48{display:block;width:100%;max-width:47px;}
+.inline49{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;}
+.inline50{font-size:12px;color:#f8f6f3;}
+.inline51{font-size:12px;color:#ff8e8e;}
+.inline52{margin:0 0 16px;font-size:9px;line-height:1.2;color:#e4e2de;margin:12px 0 0;}
+.inline53{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-left:0;padding-bottom:19px;}
+.inline54{background:#0c2945;padding:15px;height:110px;}
+.inline55{width:62px;vertical-align:top;}
+.inline56{display:block;width:100%;max-width:47px;}
+.inline57{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;}
+.inline58{font-size:12px;color:#f8f6f3;}
+.inline59{font-size:12px;color:#ff8e8e;}
+.inline60{margin:0 0 16px;font-size:9px;line-height:1.2;color:#e4e2de;margin:12px 0 0;}
+.inline61{padding:6px;background:#ffa674;text-align:center;font-size:16px;line-height:19px;}
+.inline62{height:19px;line-height:19px;font-size:1px;}
+.inline63{}
+.inline64{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-right:0;padding-bottom:19px;}
+.inline65{background:#0c2945;padding:15px;height:110px;}
+.inline66{width:62px;vertical-align:top;}
+.inline67{display:block;width:100%;max-width:47px;}
+.inline68{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;}
+.inline69{font-size:12px;color:#f8f6f3;}
+.inline70{font-size:12px;color:#9dfad4;}
+.inline71{margin:0 0 16px;font-size:9px;line-height:1.2;color:#e4e2de;margin:12px 0 0;}
+.inline72{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-left:0;padding-bottom:19px;}
+.inline73{background:#0c2945;padding:15px;height:110px;}
+.inline74{width:62px;vertical-align:top;}
+.inline75{display:block;width:100%;max-width:47px;}
+.inline76{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;}
+.inline77{font-size:12px;color:#f8f6f3;}
+.inline78{font-size:12px;color:#9dfad4;}
+.inline79{margin:0 0 16px;font-size:9px;line-height:1.2;color:#e4e2de;margin:12px 0 0;}
+.inline80{}
+.inline81{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-right:0;padding-bottom:19px;}
+.inline82{background:#0c2945;padding:15px;height:110px;}
+.inline83{width:62px;vertical-align:top;}
+.inline84{display:block;width:100%;max-width:47px;}
+.inline85{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;}
+.inline86{font-size:12px;color:#f8f6f3;}
+.inline87{font-size:12px;color:#9dfad4;}
+.inline88{margin:0 0 16px;font-size:9px;line-height:1.2;color:#e4e2de;margin:12px 0 0;}
+.inline89{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-left:0;padding-bottom:19px;}
+.inline90{background:#0c2945;padding:15px;height:110px;}
+.inline91{width:62px;vertical-align:top;}
+.inline92{display:block;width:100%;max-width:47px;}
+.inline93{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;}
+.inline94{font-size:12px;color:#f8f6f3;}
+.inline95{font-size:12px;color:#9dfad4;}
+.inline96{margin:0 0 16px;font-size:9px;line-height:1.2;color:#e4e2de;margin:12px 0 0;}
+.inline97{}
+.inline98{margin:0 0 16px;font-size:12px;line-height:1.2;}
+.inline99{height:23px;line-height:23px;font-size:1px;}
+.inline100{background-color:#0c2945;color:#f8f6f3;}
+.inline101{width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;}
+.inline102{padding:8px 12px;font-size:20px;line-height:21px;text-transform:uppercase;}
+.inline103{height:25px;line-height:25px;font-size:1px;}
+.inline104{background:#e4e2de;padding:35px 24px;}
+.inline105{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;}
+.inline106{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-right:16px;}
+.inline107{margin:0 0 16px;font-size:16px;line-height:1.2;}
+.inline108{margin:0 0 16px;font-size:16px;line-height:1.2;}
+.inline109{margin:0 0 16px;font-size:16px;line-height:1.2;}
+.inline110{margin:0 0 16px;font-size:16px;line-height:1.2;background:#ffa674;padding:6px;width:fit-content;}
+.inline111{margin:0 0 16px;font-size:16px;line-height:1.2;}
+.inline112{display:block;width:100%;box-sizing:border-box;vertical-align:top;}
+.inline113{display:block;width:100%;max-width:204px;}
+.inline114{margin:0 0 16px;font-size:16px;line-height:1.2;}
+.inline115{margin:0 0 16px;font-size:16px;line-height:1.2;}
+.inline116{margin:0 0 16px;font-size:16px;line-height:1.2;background:#ffa674;padding:6px;width:fit-content;}
+.inline117{margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;}
+.inline118{margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;}
+.inline119{margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;}
+.inline120{margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;}
+.inline121{margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;}
+.inline122{height:39px;line-height:39px;font-size:1px;}
+.inline123{background-color:#0c2945;color:#f8f6f3;}
+.inline124{width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;}
+.inline125{padding:8px 12px;font-size:20px;line-height:21px;text-transform:uppercase;}
+.inline126{height:28px;line-height:28px;font-size:1px;}
+.inline127{background:#e4e2de;padding:23px 14px;}
+.inline128{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-bottom:16px;}
+.inline129{width:69px;}
+.inline130{background:#0c2945;padding:10px 3px;}
+.inline131{display:block;width:100%;max-width:63px;}
+.inline132{display:block;width:100%;box-sizing:border-box;vertical-align:top;}
+.inline133{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;}
+.inline134{margin:0 0 16px;font-size:12px;line-height:1.2;}
+.inline135{display:inline-block;width:50%;box-sizing:border-box;padding:0 5px 10px 0;}
+.inline136{display:block;background:#ffa674;padding:8px 2px;text-align:center;color:#0c2945;text-decoration:none;font-size:10px;}
+.inline137{display:inline-block;width:50%;box-sizing:border-box;padding:0 5px 10px 0;}
+.inline138{display:block;background:#ffa674;padding:8px 2px;text-align:center;color:#0c2945;text-decoration:none;font-size:10px;}
+.inline139{display:inline-block;width:50%;box-sizing:border-box;padding:0 5px 10px 0;}
+.inline140{display:block;background:#ffa674;padding:8px 2px;text-align:center;color:#0c2945;text-decoration:none;font-size:10px;}
+.inline141{display:inline-block;width:50%;box-sizing:border-box;padding:0 5px 10px 0;}
+.inline142{display:block;background:#ffa674;padding:8px 2px;text-align:center;color:#0c2945;text-decoration:none;font-size:10px;}
+.inline143{margin:0 0 16px;font-size:12px;line-height:1.2;margin:0;}
+.inline144{height:39px;line-height:39px;font-size:1px;}
+.inline145{background-color:#0c2945;background-image:linear-gradient(90deg,#0c2945 0%,rgba(12,41,69,0) 90%),url(https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/support.png);background-position:center;background-size:cover;}
+.inline146{padding:24px;color:#f8f6f3;}
+.inline147{width:auto;max-width:100%;}
+.inline148{padding:0;}
+.inline149{margin:0 0 16px;font-size:25px;line-height:1.2;font-weight:800;}
+.inline150{width:auto;max-width:100%;}
+.inline151{background-color:#ffa674;}
+.inline152{display:block;padding:10px 15px;color:#0c2945;font-size:15px;line-height:18px;font-weight:600;text-align:center;text-decoration:none;text-transform:uppercase;}
+.inline153{height:39px;line-height:39px;font-size:1px;}
+.inline154{background-color:#0c2945;color:#f8f6f3;}
+.inline155{width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;}
+.inline156{padding:8px 12px;font-size:20px;line-height:21px;text-transform:uppercase;}
+.inline157{height:17px;line-height:17px;font-size:1px;}
+.inline158{padding:14px;background:#e4e2de;}
+.inline159{width:90px;vertical-align:middle;}
+.inline160{width:60px;}
+.inline161{padding:7px;background:#0c2945;}
+.inline162{display:block;width:100%;max-width:46px;}
+.inline163{margin:0 0 16px;font-size:10px;line-height:1.2;color:#8c8c8c;margin:0 0 5px;}
+.inline164{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#051526;margin:0 0 6px;}
+.inline165{margin:0 0 16px;font-size:10px;line-height:1.2;color:#696969;margin:0;}
+.inline166{height:17px;line-height:17px;font-size:1px;}
+.inline167{padding:14px;background:#e4e2de;}
+.inline168{width:90px;vertical-align:middle;}
+.inline169{width:60px;}
+.inline170{padding:7px;background:#0c2945;}
+.inline171{display:block;width:100%;max-width:46px;}
+.inline172{margin:0 0 16px;font-size:10px;line-height:1.2;color:#8c8c8c;margin:0 0 5px;}
+.inline173{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#051526;margin:0 0 6px;}
+.inline174{margin:0 0 16px;font-size:10px;line-height:1.2;color:#696969;margin:0;}
+.inline175{height:17px;line-height:17px;font-size:1px;}
+.inline176{padding:14px;background:#e4e2de;}
+.inline177{width:90px;vertical-align:middle;}
+.inline178{width:60px;}
+.inline179{padding:7px;background:#0c2945;}
+.inline180{display:block;width:100%;max-width:46px;}
+.inline181{margin:0 0 16px;font-size:10px;line-height:1.2;color:#8c8c8c;margin:0 0 5px;}
+.inline182{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#051526;margin:0 0 6px;}
+.inline183{margin:0 0 16px;font-size:10px;line-height:1.2;color:#696969;margin:0;}
+.inline184{height:17px;line-height:17px;font-size:1px;}
+.inline185{padding:14px;background:#e4e2de;}
+.inline186{width:90px;vertical-align:middle;}
+.inline187{width:60px;}
+.inline188{padding:7px;background:#0c2945;}
+.inline189{display:block;width:100%;max-width:46px;}
+.inline190{margin:0 0 16px;font-size:10px;line-height:1.2;color:#8c8c8c;margin:0 0 5px;}
+.inline191{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#051526;margin:0 0 6px;}
+.inline192{margin:0 0 16px;font-size:10px;line-height:1.2;color:#696969;margin:0;}
+.inline193{height:17px;line-height:17px;font-size:1px;}
+.inline194{}
+.inline195{margin:0 0 16px;font-size:12px;line-height:1.2;}
+.inline196{height:23px;line-height:23px;font-size:1px;}
+.inline197{background-color:#0c2945;color:#f8f6f3;}
+.inline198{width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;}
+.inline199{padding:8px 12px;font-size:20px;line-height:21px;text-transform:uppercase;}
+.inline200{height:25px;line-height:25px;font-size:1px;}
+.inline201{padding:36px 30px;background:#e4e2de;}
+.inline202{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-right:18px;padding-bottom:20px;}
+.inline203{margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:700;}
+.inline204{margin:0 0 16px;font-size:10px;line-height:1.2;}
+.inline205{margin:0 0 16px;font-size:10px;line-height:1.2;}
+.inline206{margin:0 0 16px;font-size:10px;line-height:1.2;font-weight:700;}
+.inline207{width:auto;max-width:100%;}
+.inline208{background-color:#ffa674;}
+.inline209{display:block;padding:10px 15px;color:#0c2945;font-size:15px;line-height:18px;font-weight:600;text-align:center;text-decoration:none;text-transform:uppercase;}
+.inline210{display:block;width:100%;box-sizing:border-box;vertical-align:middle;}
+.inline211{display:block;width:100%;max-width:280px;}
+.inline212{height:39px;line-height:39px;font-size:1px;}
+.inline213{background-color:#0c2945;background-image:url(https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/closing.png);background-position:center;background-size:cover;}
+.inline214{padding:24px;color:#f8f6f3;}
+.inline215{margin:0 0 16px;font-size:25px;line-height:1.2;font-weight:800;text-align:center;}
+.inline216{text-align:center;}
+.inline217{width:auto;max-width:100%;}
+.inline218{background-color:#ffa674;}
+.inline219{display:block;padding:10px 15px;color:#0c2945;font-size:15px;line-height:18px;font-weight:600;text-align:center;text-decoration:none;text-transform:uppercase;}
+.inline220{height:39px;line-height:39px;font-size:1px;}
+.inline221{background:#0c2945;padding:35px 20px 24px;}
+.inline222{display:block;width:100%;box-sizing:border-box;vertical-align:top;padding-bottom:16px;}
+.inline223{display:block;width:100%;max-width:138px;}
+.inline224{display:block;width:100%;box-sizing:border-box;vertical-align:top;}
+.inline225{width:224px;max-width:100%;margin-left:0;margin-right:auto;}
+.inline226{width:28px;}
+.inline227{width:20px;}
+.inline228{padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;}
+.inline229{display:block;width:100%;max-width:12px;}
+.inline230{width:28px;}
+.inline231{width:20px;}
+.inline232{padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;}
+.inline233{display:block;width:100%;max-width:12px;}
+.inline234{width:28px;}
+.inline235{width:20px;}
+.inline236{padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;}
+.inline237{display:block;width:100%;max-width:12px;}
+.inline238{width:28px;}
+.inline239{width:20px;}
+.inline240{padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;}
+.inline241{display:block;width:100%;max-width:12px;}
+.inline242{width:28px;}
+.inline243{width:20px;}
+.inline244{padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;}
+.inline245{display:block;width:100%;max-width:12px;}
+.inline246{width:28px;}
+.inline247{width:20px;}
+.inline248{padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;}
+.inline249{display:block;width:100%;max-width:12px;}
+.inline250{width:28px;}
+.inline251{display:block;width:100%;max-width:20px;}
+.inline252{width:28px;}
+.inline253{display:block;width:100%;max-width:20px;}
+.inline254{height:18px;line-height:18px;font-size:1px;}
+.inline255{margin:0 0 16px;font-size:8px;line-height:1.2;color:#f8f6f3;}
+.inline256{color:#f8f6f3;text-decoration:underline;}
+.inline257{margin:0 0 16px;font-size:8px;line-height:1.2;color:#f8f6f3;}
+.inline258{margin:0 0 16px;font-size:8px;line-height:1.2;color:#f8f6f3;}
+.inline259{margin:0 0 16px;font-size:8px;line-height:1.2;color:#f8f6f3;}
+.inline260{background:#0c2945;}
+.inline261{display:block;width:100%;max-width:600px;}
+body{margin:0;padding:0;}table{border-collapse:collapse;}img{}@media only screen and (min-width:621px){.stack{display:table-cell;}.col50{width:50%;}.col58{width:58%;}.col42{width:42%;}.col18{width:18%;}.col82{width:82%;}.col44{width:44%;}.col56{width:56%;}.col55{width:55%;}.col45{width:45%;}.card-left{padding-right:9.5px;}.card-right{padding-left:9.5px;}.pair{display:table-cell;width:25%;}.hero-copy{width:46.4%;}.hero-art{width:53.6%;}}@media only screen and (max-width:620px){.shell{padding-left:16px;padding-right:16px;}.intro-title{font-size:28px;}.panel{padding:24px 16px;}.section-title{font-size:17px;}.story-copy,.post-copy{padding-right:0;}.story-image,.post-image{padding-bottom:16px;}.card-description{font-size:13px;line-height:1.4;}.card-pad{height:auto;}.legal{font-size:12px;line-height:1.5;}.footer-social table{margin-left:0;}.hero-copy{padding:18px 12px;}p,a{overflow-wrap:break-word;}}
+</style>
+</head>
+<body class="inline0" style="margin:0;padding:0;background:#f8f6f3;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+<tr>
+<td align="center">
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline1" style="width:100%;max-width:600px;table-layout:fixed;background:#f8f6f3;color:#0c2945;font-family:Archivo,Arial,Helvetica,sans-serif;">
+<tr>
+<td class="inline2 " style="background:#0c2945;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="62%" class="inline3 hero-copy" style="background:#0c2945;box-sizing:border-box;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline4 ">
+<a href="https://bitdelta.com/en">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/logo.png" width="138" height="24" layout="responsive" alt="BitDelta" class="inline5" style="display:block;width:100%;max-width:138px;"></amp-img>
+</a>
+</td>
+</tr>
+<tr>
+<td class="inline6 " style="height:24px;line-height:24px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline7 " style="font-size:24px;line-height:28px;font-weight:800;color:#f8f6f3;">BitDelta Global</td>
+</tr>
+<tr>
+<td class="inline8 " style="font-size:24px;line-height:28px;font-weight:800;color:#f8f6f3;">Week</td>
+</tr>
+<tr>
+<td class="inline9 " style="height:22px;line-height:22px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline10 ">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline11" style="width:auto;">
+<tr>
+<td class="inline12 " style="background:#f7ded0;color:#051526;font-size:10px;line-height:12px;padding:5px;">04 - 10 DECEMBER, 2026</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+<td width="38%" class="inline13 hero-art" style="background:#0c2945 url(https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/hero.png) right center/auto 100% no-repeat;">&#160;</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline14 shell">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline15 " style="height:22px;line-height:22px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline16 ">
+<p class="inline17 intro-title" style="margin:0 0 16px;line-height:1.2;font-weight:800;line-height:1.15;">Crypto moves. Market insights. What&#x27;s next.</p>
+<p class="inline18 " style="margin:0 0 16px;font-size:16px;line-height:1.2;">Crypto markets faced renewed selling pressure this week as the Federal Reserve&#x27;s latest rate decision and outlook weighed on risk appetite. Bitcoin slipped below $50,000, while Ethereum, BNB and XRP also recorded weekly declines. Meanwhile, selected altcoins continued to post notable gains, highlighting the varied performance across the market.</p>
+<p class="inline19 " style="margin:0 0 16px;font-size:16px;line-height:1.2;">Here&#x27;s your weekly briefing on the latest crypto movements, industry developments and what&#x27;s coming up next.</p>
+</td>
+</tr>
+<tr>
+<td class="inline20 " style="height:23px;line-height:23px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline21 " style="background-color:#0c2945;color:#f8f6f3;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="45" class="inline22" style="width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;">01.</td>
+<td class="inline23 section-title" style="padding:8px 12px;line-height:21px;text-transform:uppercase;">CRYPTO MOVERS OF THE WEEK</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline24 " style="height:19px;line-height:19px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline25 " style="padding:6px;background:#ffa674;text-align:center;font-size:16px;line-height:19px;">TOP 10 COINS</td>
+</tr>
+<tr>
+<td class="inline26 " style="height:19px;line-height:19px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline27 ">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline28 stack col50 card-left" width="50%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:19px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline29 card-pad" style="background:#0c2945;padding:15px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="62" valign="top" class="inline30" style="width:62px;vertical-align:top;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/btc.png" width="47" height="55" layout="responsive" alt="Bitcoin (BTC)" class="inline31" style="display:block;width:100%;max-width:47px;"></amp-img>
+</td>
+<td valign="top">
+<p class="inline32 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;">Bitcoin (BTC)</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline33" style="font-size:12px;color:#f8f6f3;">$47,484</td>
+<td align="right" class="inline34" style="font-size:12px;color:#ff8e8e;">↓8.38%</td>
+</tr>
+</table>
+<p class="inline35 card-description" style="margin:0 0 16px;color:#e4e2de;margin:12px 0 0;">Bitcoin fell below $50,000 as tighter monetary-policy expectations and weaker risk sentiment put pressure on the broader crypto market.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+<td class="inline36 stack col50 card-right" width="50%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:19px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline37 card-pad" style="background:#0c2945;padding:15px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="62" valign="top" class="inline38" style="width:62px;vertical-align:top;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/eth.png" width="47" height="55" layout="responsive" alt="Ethereum (ETH)" class="inline39" style="display:block;width:100%;max-width:47px;"></amp-img>
+</td>
+<td valign="top">
+<p class="inline40 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;">Ethereum (ETH)</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline41" style="font-size:12px;color:#f8f6f3;">$1,462</td>
+<td align="right" class="inline42" style="font-size:12px;color:#ff8e8e;">↓5.06%</td>
+</tr>
+</table>
+<p class="inline43 card-description" style="margin:0 0 16px;color:#e4e2de;margin:12px 0 0;">Ether declined over the week as selling pressure spread across major digital assets.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline44 ">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline45 stack col50 card-left" width="50%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:19px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline46 card-pad" style="background:#0c2945;padding:15px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="62" valign="top" class="inline47" style="width:62px;vertical-align:top;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/bnb.png" width="47" height="55" layout="responsive" alt="BNB" class="inline48" style="display:block;width:100%;max-width:47px;"></amp-img>
+</td>
+<td valign="top">
+<p class="inline49 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;">BNB</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline50" style="font-size:12px;color:#f8f6f3;">$443.73</td>
+<td align="right" class="inline51" style="font-size:12px;color:#ff8e8e;">↓ 12.25%</td>
+</tr>
+</table>
+<p class="inline52 card-description" style="margin:0 0 16px;color:#e4e2de;margin:12px 0 0;">BNB recorded a double-digit weekly decline, reflecting weakness across large-cap cryptocurrencies.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+<td class="inline53 stack col50 card-right" width="50%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:19px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline54 card-pad" style="background:#0c2945;padding:15px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="62" valign="top" class="inline55" style="width:62px;vertical-align:top;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/xrp.png" width="47" height="55" layout="responsive" alt="XRP" class="inline56" style="display:block;width:100%;max-width:47px;"></amp-img>
+</td>
+<td valign="top">
+<p class="inline57 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;">XRP</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline58" style="font-size:12px;color:#f8f6f3;">$0.7988</td>
+<td align="right" class="inline59" style="font-size:12px;color:#ff8e8e;">↓ 7.09%</td>
+</tr>
+</table>
+<p class="inline60 card-description" style="margin:0 0 16px;color:#e4e2de;margin:12px 0 0;">XRP moved lower alongside the wider market as investors reassessed exposure to digital assets.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline61 " style="padding:6px;background:#ffa674;text-align:center;font-size:16px;line-height:19px;">TOP 100 COINS</td>
+</tr>
+<tr>
+<td class="inline62 " style="height:19px;line-height:19px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline63 ">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline64 stack col50 card-left" width="50%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:19px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline65 card-pad" style="background:#0c2945;padding:15px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="62" valign="top" class="inline66" style="width:62px;vertical-align:top;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/pieverse.png" width="47" height="55" layout="responsive" alt="PIEVERSE" class="inline67" style="display:block;width:100%;max-width:47px;"></amp-img>
+</td>
+<td valign="top">
+<p class="inline68 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;">PIEVERSE</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline69" style="font-size:12px;color:#f8f6f3;">$4.43</td>
+<td align="right" class="inline70" style="font-size:12px;color:#9dfad4;">↑ 56.48%</td>
+</tr>
+</table>
+<p class="inline71 card-description" style="margin:0 0 16px;color:#e4e2de;margin:12px 0 0;">Pieverse led the selected weekly gainers, recording a strong advance despite broader market weakness.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+<td class="inline72 stack col50 card-right" width="50%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:19px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline73 card-pad" style="background:#0c2945;padding:15px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="62" valign="top" class="inline74" style="width:62px;vertical-align:top;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/pons.png" width="47" height="55" layout="responsive" alt="PONS" class="inline75" style="display:block;width:100%;max-width:47px;"></amp-img>
+</td>
+<td valign="top">
+<p class="inline76 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;">PONS</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline77" style="font-size:12px;color:#f8f6f3;">$0.1346</td>
+<td align="right" class="inline78" style="font-size:12px;color:#9dfad4;">↑ 36.21%</td>
+</tr>
+</table>
+<p class="inline79 card-description" style="margin:0 0 16px;color:#e4e2de;margin:12px 0 0;">PONS posted a notable weekly gain, placing it among the strongest performers in the selected market snapshot.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline80 ">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline81 stack col50 card-left" width="50%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:19px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline82 card-pad" style="background:#0c2945;padding:15px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="62" valign="top" class="inline83" style="width:62px;vertical-align:top;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/strk.png" width="47" height="55" layout="responsive" alt="STARKNET (STRK)" class="inline84" style="display:block;width:100%;max-width:47px;"></amp-img>
+</td>
+<td valign="top">
+<p class="inline85 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;">STARKNET (STRK)</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline86" style="font-size:12px;color:#f8f6f3;">$0.03998</td>
+<td align="right" class="inline87" style="font-size:12px;color:#9dfad4;">↑ 34.15%</td>
+</tr>
+</table>
+<p class="inline88 card-description" style="margin:0 0 16px;color:#e4e2de;margin:12px 0 0;">Starknet advanced over the week, attracting attention among the leading altcoin gainers.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+<td class="inline89 stack col50 card-right" width="50%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:19px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline90 card-pad" style="background:#0c2945;padding:15px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="62" valign="top" class="inline91" style="width:62px;vertical-align:top;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/btt.png" width="47" height="55" layout="responsive" alt="BITTORRENT (BTT)" class="inline92" style="display:block;width:100%;max-width:47px;"></amp-img>
+</td>
+<td valign="top">
+<p class="inline93 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#f8f6f3;">BITTORRENT (BTT)</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline94" style="font-size:12px;color:#f8f6f3;">$0.0000003417</td>
+<td align="right" class="inline95" style="font-size:12px;color:#9dfad4;">↑ 13.81%</td>
+</tr>
+</table>
+<p class="inline96 card-description" style="margin:0 0 16px;color:#e4e2de;margin:12px 0 0;">BitTorrent recorded a positive weekly move, showing relative strength during a volatile market period.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline97 ">
+<p class="inline98 " style="margin:0 0 16px;font-size:12px;line-height:1.2;">Market snapshot: 10 December 2026. Major cryptocurrency prices and seven-day changes updated at 15:52 UTC. Selected Top 100 movers updated at 11:05 UTC. Prices are indicative and may vary across exchanges.</p>
+</td>
+</tr>
+<tr>
+<td class="inline99 " style="height:23px;line-height:23px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline100 " style="background-color:#0c2945;color:#f8f6f3;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="45" class="inline101" style="width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;">02.</td>
+<td class="inline102 section-title" style="padding:8px 12px;line-height:21px;text-transform:uppercase;">THE BIG STORY</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline103 " style="height:25px;line-height:25px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline104 panel" style="background:#e4e2de;">
+<p class="inline105 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;">Bitcoin falls below $50,000 as FED Outlook weighs on crypto</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline106 stack col58 story-copy" width="58%" valign="top" style="box-sizing:border-box;vertical-align:top;">
+<p class="inline107 " style="margin:0 0 16px;font-size:16px;line-height:1.2;">Bitcoin&#x27;s latest decline has brought the $50,000 level back into focus. The move followed the Federal Reserve&#x27;s 25-basis-point rate increase and its signal that further monetary tightening may be possible in 2027.</p>
+<p class="inline108 " style="margin:0 0 16px;font-size:16px;line-height:1.2;">The latest US inflation data added to market concerns, reinforcing expectations that interest rates could remain elevated for longer.</p>
+<p class="inline109 " style="margin:0 0 16px;font-size:16px;line-height:1.2;">The pressure extended across the digital-asset market, with Ethereum and XRP also recording declines.</p>
+<p class="inline110 " style="margin:0 0 16px;font-size:16px;line-height:1.2;background:#ffa674;padding:6px;width:fit-content;">Why it matters</p>
+<p class="inline111 " style="margin:0 0 16px;font-size:16px;line-height:1.2;">
+<strong>Risk appetite</strong>
+<br>Higher interest-rate expectations can reduce appetite for risk-sensitive assets, including cryptocurrencies.</p>
+</td>
+<td class="inline112 stack col42 story-image" width="42%" valign="top" style="box-sizing:border-box;vertical-align:top;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/story.png" width="204" height="396" layout="responsive" alt="Bitcoin market illustration" class="inline113" style="display:block;width:100%;max-width:204px;"></amp-img>
+</td>
+</tr>
+</table>
+<p class="inline114 " style="margin:0 0 16px;font-size:16px;line-height:1.2;">
+<strong>Market liquidity</strong>
+<br>Sharp price movements can increase volatility and trigger liquidations across leveraged crypto positions.</p>
+<p class="inline115 " style="margin:0 0 16px;font-size:16px;line-height:1.2;">
+<strong>Bitcoin sentiment</strong>
+<br>Bitcoin&#x27;s move below $50,000 has put key price levels and market confidence back in focus.</p>
+<p class="inline116 " style="margin:0 0 16px;font-size:16px;line-height:1.2;background:#ffa674;padding:6px;width:fit-content;">What to watch</p>
+<p class="inline117 " style="margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;">• Bitcoin&#x27;s price action around the $47,000–$50,000 range.</p>
+<p class="inline118 " style="margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;">• Further comments from Federal Reserve officials.</p>
+<p class="inline119 " style="margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;">• Institutional crypto investment flows.</p>
+<p class="inline120 " style="margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;">• Ethereum and major altcoin performance.</p>
+<p class="inline121 " style="margin:0 0 16px;font-size:16px;line-height:1.2;margin:0 0 4px;">• Changes in market liquidity and volatility.</p>
+</td>
+</tr>
+<tr>
+<td class="inline122 " style="height:39px;line-height:39px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline123 " style="background-color:#0c2945;color:#f8f6f3;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="45" class="inline124" style="width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;">03.</td>
+<td class="inline125 section-title" style="padding:8px 12px;line-height:21px;text-transform:uppercase;">FRESH ON BITDELTA</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline126 " style="height:28px;line-height:28px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline127 " style="background:#e4e2de;padding:23px 14px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline128 stack col18 " width="18%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:16px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline129" style="width:69px;">
+<tr>
+<td class="inline130 " style="background:#0c2945;padding:10px 3px;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/listing.png" width="63" height="61" layout="responsive" alt="New trading pairs" class="inline131" style="display:block;width:100%;max-width:63px;"></amp-img>
+</td>
+</tr>
+</table>
+</td>
+<td class="inline132 stack col82 " width="82%" valign="top" style="box-sizing:border-box;vertical-align:top;">
+<p class="inline133 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;">4 New Spot Trading Pairs. Now Live.</p>
+<p class="inline134 " style="margin:0 0 16px;font-size:12px;line-height:1.2;">Four new trading pairs have joined BitDelta&#x27;s spot markets. Explore the latest additions:</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline135 pair" width="50%" style="box-sizing:border-box;padding:0 5px 10px 0;">
+<a href="https://bitdelta.com/en/trade/spot/senso-usdt?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=new_listing_newsletter&amp;utm_content=senso" class="inline136" style="display:block;background:#ffa674;padding:8px 2px;text-align:center;color:#0c2945;text-decoration:none;font-size:10px;">SENSO/USDT</a>
+</td>
+<td class="inline137 pair" width="50%" style="box-sizing:border-box;padding:0 5px 10px 0;">
+<a href="https://bitdelta.com/en/trade/spot/slp-usdt?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=new_listing_newsletter&amp;utm_content=slp" class="inline138" style="display:block;background:#ffa674;padding:8px 2px;text-align:center;color:#0c2945;text-decoration:none;font-size:10px;">SLP/USDT</a>
+</td>
+<td class="inline139 pair" width="50%" style="box-sizing:border-box;padding:0 5px 10px 0;">
+<a href="https://bitdelta.com/en/trade/spot/rari-usdt?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=new_listing_newsletter&amp;utm_content=rari" class="inline140" style="display:block;background:#ffa674;padding:8px 2px;text-align:center;color:#0c2945;text-decoration:none;font-size:10px;">RARI/USDT</a>
+</td>
+<td class="inline141 pair" width="50%" style="box-sizing:border-box;padding:0 5px 10px 0;">
+<a href="https://bitdelta.com/en/trade/spot/twt-usdt?utm_source=newsletter&amp;utm_medium=email&amp;utm_campaign=new_listing_newsletter&amp;utm_content=twt" class="inline142" style="display:block;background:#ffa674;padding:8px 2px;text-align:center;color:#0c2945;text-decoration:none;font-size:10px;">TWT/USDT</a>
+</td>
+</tr>
+</table>
+<p class="inline143 " style="margin:0 0 16px;font-size:12px;line-height:1.2;margin:0;">Discover the new pairs and explore more crypto markets on BitDelta.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline144 " style="height:39px;line-height:39px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline145 " style="background-color:#0c2945;background-image:linear-gradient(90deg,#0c2945 0%,rgba(12,41,69,0) 90%),url(https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/support.png);background-position:center;background-size:cover;">
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline146 banner-pad" style="padding:24px;color:#f8f6f3;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline147" style="width:auto;max-width:100%;">
+<tr>
+<td class="inline148 " style="padding:0;">
+<p class="inline149 " style="margin:0 0 16px;font-size:25px;line-height:1.2;font-weight:800;">Explore Crypto Markets</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline150" style="width:auto;max-width:100%;">
+<tr>
+<td class="inline151 " style="background-color:#ffa674;">
+<a href="https://help.bitdelta.com/hc/en-us" class="inline152" style="display:block;padding:10px 15px;color:#0c2945;font-size:15px;line-height:18px;font-weight:600;text-align:center;text-decoration:none;text-transform:uppercase;">Chat with us</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+<tr>
+<td class="inline153 " style="height:39px;line-height:39px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline154 " style="background-color:#0c2945;color:#f8f6f3;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="45" class="inline155" style="width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;">04.</td>
+<td class="inline156 section-title" style="padding:8px 12px;line-height:21px;text-transform:uppercase;">WHAT&#x27;S NEXT?</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline157 " style="height:17px;line-height:17px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline158 " style="padding:14px;background:#e4e2de;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="90" class="inline159" style="width:90px;vertical-align:middle;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline160" style="width:60px;">
+<tr>
+<td class="inline161 " style="padding:7px;background:#0c2945;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/calendar.png" width="46" height="51" layout="responsive" alt="Calendar" class="inline162" style="display:block;width:100%;max-width:46px;"></amp-img>
+</td>
+</tr>
+</table>
+</td>
+<td>
+<p class="inline163 " style="margin:0 0 16px;font-size:10px;line-height:1.2;color:#8c8c8c;margin:0 0 5px;">15 December | Tuesday</p>
+<p class="inline164 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#051526;margin:0 0 6px;">CFTC | 24/7 Trading Roundtable | US</p>
+<p class="inline165 " style="margin:0 0 16px;font-size:10px;line-height:1.2;color:#696969;margin:0;">The Commodity Futures Trading Commission is scheduled to host an industry discussion on round-the-clock trading, tokenisation and derivatives market infrastructure.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline166 " style="height:17px;line-height:17px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline167 " style="padding:14px;background:#e4e2de;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="90" class="inline168" style="width:90px;vertical-align:middle;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline169" style="width:60px;">
+<tr>
+<td class="inline170 " style="padding:7px;background:#0c2945;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/calendar.png" width="46" height="51" layout="responsive" alt="Calendar" class="inline171" style="display:block;width:100%;max-width:46px;"></amp-img>
+</td>
+</tr>
+</table>
+</td>
+<td>
+<p class="inline172 " style="margin:0 0 16px;font-size:10px;line-height:1.2;color:#8c8c8c;margin:0 0 5px;">16 December | Wednesday</p>
+<p class="inline173 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#051526;margin:0 0 6px;">Retail Sales | US</p>
+<p class="inline174 " style="margin:0 0 16px;font-size:10px;line-height:1.2;color:#696969;margin:0;">The latest US retail sales figures will offer insight into consumer spending and economic activity, potentially influencing broader risk sentiment across financial markets.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline175 " style="height:17px;line-height:17px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline176 " style="padding:14px;background:#e4e2de;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="90" class="inline177" style="width:90px;vertical-align:middle;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline178" style="width:60px;">
+<tr>
+<td class="inline179 " style="padding:7px;background:#0c2945;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/calendar.png" width="46" height="51" layout="responsive" alt="Calendar" class="inline180" style="display:block;width:100%;max-width:46px;"></amp-img>
+</td>
+</tr>
+</table>
+</td>
+<td>
+<p class="inline181 " style="margin:0 0 16px;font-size:10px;line-height:1.2;color:#8c8c8c;margin:0 0 5px;">17 December | Thursday</p>
+<p class="inline182 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#051526;margin:0 0 6px;">European Central Bank | Monetary Policy Decision</p>
+<p class="inline183 " style="margin:0 0 16px;font-size:10px;line-height:1.2;color:#696969;margin:0;">The ECB&#x27;s policy announcement and guidance will be closely watched for implications across the euro and global financial markets.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline184 " style="height:17px;line-height:17px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline185 " style="padding:14px;background:#e4e2de;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="90" class="inline186" style="width:90px;vertical-align:middle;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline187" style="width:60px;">
+<tr>
+<td class="inline188 " style="padding:7px;background:#0c2945;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/calendar.png" width="46" height="51" layout="responsive" alt="Calendar" class="inline189" style="display:block;width:100%;max-width:46px;"></amp-img>
+</td>
+</tr>
+</table>
+</td>
+<td>
+<p class="inline190 " style="margin:0 0 16px;font-size:10px;line-height:1.2;color:#8c8c8c;margin:0 0 5px;">18 December | Friday</p>
+<p class="inline191 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:600;color:#051526;margin:0 0 6px;">Bank Of Japan | Monetary Policy Decision</p>
+<p class="inline192 " style="margin:0 0 16px;font-size:10px;line-height:1.2;color:#696969;margin:0;">The Bank of Japan&#x27;s decision will be important for yen movements, global liquidity expectations and wider market sentiment.</p>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline193 " style="height:17px;line-height:17px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline194 ">
+<p class="inline195 " style="margin:0 0 16px;font-size:12px;line-height:1.2;">Disclaimer: Event dates, schedules and announcements are subject to change. The information is provided for general informational purposes only and should not be considered financial or investment advice. Please refer to official sources for the latest updates and verify all details before making trading decisions.</p>
+</td>
+</tr>
+<tr>
+<td class="inline196 " style="height:23px;line-height:23px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline197 " style="background-color:#0c2945;color:#f8f6f3;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td width="45" class="inline198" style="width:45px;padding:8px 12px;border-right:1px solid #f8f6f3;font-size:20px;line-height:21px;">05.</td>
+<td class="inline199 section-title" style="padding:8px 12px;line-height:21px;text-transform:uppercase;">Post of the week</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline200 " style="height:25px;line-height:25px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline201 panel" style="background:#e4e2de;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline202 stack col44 post-copy" width="44%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:20px;">
+<p class="inline203 " style="margin:0 0 16px;font-size:16px;line-height:1.2;font-weight:700;">Deposit Milestone Rush Is Live!</p>
+<p class="inline204 " style="margin:0 0 16px;font-size:10px;line-height:1.2;">Team up for a chance to win up to 2 iPhone 18 Pro devices, 1 iPhone 18 Pro Max and a 5 USDT Trading Bonus .</p>
+<p class="inline205 " style="margin:0 0 16px;font-size:10px;line-height:1.2;">Complete KYC Level 1, deposit and hold 50 USDT for 7 days, and trade 100 USDT to qualify.</p>
+<p class="inline206 " style="margin:0 0 16px;font-size:10px;line-height:1.2;font-weight:700;">4–27 December 2026 | Open to new and existing users.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline207" style="width:auto;max-width:100%;">
+<tr>
+<td class="inline208 " style="background-color:#ffa674;">
+<a href="https://x.com/bitdelta/status/2128913784832229685" class="inline209" style="display:block;padding:10px 15px;color:#0c2945;font-size:15px;line-height:18px;font-weight:600;text-align:center;text-decoration:none;text-transform:uppercase;">Read the post</a>
+</td>
+</tr>
+</table>
+</td>
+<td class="inline210 stack col56 post-image" width="56%" valign="middle" align="center" style="box-sizing:border-box;vertical-align:middle;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/post.png" width="280" height="158" layout="responsive" alt="Deposit Milestone Rush promotion" class="inline211" style="margin-left:auto;margin-right:auto;display:block;width:100%;max-width:280px;"></amp-img>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline212 " style="height:39px;line-height:39px;font-size:1px;">&#160;</td>
+</tr>
+<tr>
+<td class="inline213 " style="background-color:#0c2945;background-image:url(https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/closing.png);background-position:center;background-size:cover;">
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline214 banner-pad" style="padding:24px;color:#f8f6f3;">
+<p class="inline215 " style="margin:0 0 16px;font-size:25px;line-height:1.2;font-weight:800;text-align:center;">Stay informed. Keep exploring. Catch the next move.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline216 " style="text-align:center;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" align="center" class="inline217" style="width:auto;max-width:100%;">
+<tr>
+<td class="inline218 " style="background-color:#ffa674;">
+<a href="https://bitdelta.com/en/markets/spot/all" class="inline219" style="display:block;padding:10px 15px;color:#0c2945;font-size:15px;line-height:18px;font-weight:600;text-align:center;text-decoration:none;text-transform:uppercase;">Explore crypto markets</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+<tr>
+<td class="inline220 " style="height:39px;line-height:39px;font-size:1px;">&#160;</td>
+</tr>
+</table>
+</td>
+</tr>
+<tr>
+<td class="inline221 footer" style="background:#0c2945;padding:35px 20px 24px;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline222 stack col55 footer-brand" width="55%" valign="top" style="box-sizing:border-box;vertical-align:top;padding-bottom:16px;">
+<a href="https://bitdelta.com/en">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/logo.png" width="138" height="24" layout="responsive" alt="BitDelta" class="inline223" style="display:block;width:100%;max-width:138px;"></amp-img>
+</a>
+</td>
+<td class="inline224 stack col45 footer-social" width="45%" valign="top" style="box-sizing:border-box;vertical-align:top;">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline225" style="width:224px;max-width:100%;margin-left:0;margin-right:auto;">
+<tr>
+<td width="28" class="inline226" style="width:28px;">
+<a href="https://x.com/bitdelta">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline227" style="width:20px;">
+<tr>
+<td class="inline228 " style="padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/social0.png" width="12" height="12" layout="responsive" alt="X" class="inline229" style="display:block;width:100%;max-width:12px;"></amp-img>
+</td>
+</tr>
+</table>
+</a>
+</td>
+<td width="28" class="inline230" style="width:28px;">
+<a href="https://t.me/BitDelta_Official">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline231" style="width:20px;">
+<tr>
+<td class="inline232 " style="padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/social1.png" width="12" height="12" layout="responsive" alt="Telegram" class="inline233" style="display:block;width:100%;max-width:12px;"></amp-img>
+</td>
+</tr>
+</table>
+</a>
+</td>
+<td width="28" class="inline234" style="width:28px;">
+<a href="https://www.facebook.com/bitdelta/">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline235" style="width:20px;">
+<tr>
+<td class="inline236 " style="padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/social2.png" width="12" height="12" layout="responsive" alt="Facebook" class="inline237" style="display:block;width:100%;max-width:12px;"></amp-img>
+</td>
+</tr>
+</table>
+</a>
+</td>
+<td width="28" class="inline238" style="width:28px;">
+<a href="https://www.instagram.com/bitdelta_com/">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline239" style="width:20px;">
+<tr>
+<td class="inline240 " style="padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/social3.png" width="12" height="12" layout="responsive" alt="Instagram" class="inline241" style="display:block;width:100%;max-width:12px;"></amp-img>
+</td>
+</tr>
+</table>
+</a>
+</td>
+<td width="28" class="inline242" style="width:28px;">
+<a href="https://www.youtube.com/@Bitdelta">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline243" style="width:20px;">
+<tr>
+<td class="inline244 " style="padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/social4.png" width="12" height="12" layout="responsive" alt="YouTube" class="inline245" style="display:block;width:100%;max-width:12px;"></amp-img>
+</td>
+</tr>
+</table>
+</a>
+</td>
+<td width="28" class="inline246" style="width:28px;">
+<a href="https://www.linkedin.com/company/bitdelta/">
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" class="inline247" style="width:20px;">
+<tr>
+<td class="inline248 " style="padding:3px;border:1px solid #7b8b98;border-radius:3px;opacity:0.5;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/social5.png" width="12" height="12" layout="responsive" alt="LinkedIn" class="inline249" style="display:block;width:100%;max-width:12px;"></amp-img>
+</td>
+</tr>
+</table>
+</a>
+</td>
+<td width="28" class="inline250" style="width:28px;">
+<a href="https://www.coingecko.com/en/exchanges/bitdelta">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/social6.png" width="20" height="20" layout="responsive" alt="CoinGecko" class="inline251" style="display:block;width:100%;max-width:20px;"></amp-img>
+</a>
+</td>
+<td width="28" class="inline252" style="width:28px;">
+<a href="https://coinmarketcap.com/exchanges/bitdelta/">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/social7.png" width="20" height="20" layout="responsive" alt="CoinMarketCap" class="inline253" style="display:block;width:100%;max-width:20px;"></amp-img>
+</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" >
+<tr>
+<td class="inline254 " style="height:18px;line-height:18px;font-size:1px;">&#160;</td>
+</tr>
+</table>
+<p class="inline255 legal" style="margin:0 0 16px;color:#f8f6f3;">In case of any queries, please contact our 24/7 Chat Support or email us at <a href="mailto:support@bitdelta.com" class="inline256" style="color:#f8f6f3;text-decoration:underline;">support@bitdelta.com</a>.</p>
+<p class="inline257 legal" style="margin:0 0 16px;color:#f8f6f3;">Virtual assets are highly volatile and may result in the loss of all or part of an investment. Virtual assets may also be illiquid, difficult to transfer, and may not be suitable for all investors.</p>
+<p class="inline258 legal" style="margin:0 0 16px;color:#f8f6f3;">Kindly note: Please be aware of phishing sites and always make sure you are visiting the official bitdelta.com website when entering sensitive data. You have received this email as a registered user of bitdelta.com</p>
+<p class="inline259 legal" style="margin:0 0 16px;color:#f8f6f3;">© 2026 BitDelta. All rights reserved.</p>
+</td>
+</tr>
+<tr>
+<td class="inline260 " style="background:#0c2945;">
+<amp-img src="https://raw.githubusercontent.com/ApurbaEast/Newsletter/main/11.12.2026/assets/watermark.png" width="600" height="76" layout="responsive" alt="" class="inline261" style="display:block;width:100%;max-width:600px;"></amp-img>
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+</table>
+</body>
+</html>
