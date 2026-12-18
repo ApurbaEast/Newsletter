@@ -1,0 +1,78 @@
+[
+  {
+    "url": "https://bitdelta.com/en",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://bitdelta.com/en/markets/spot/all",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://bitdelta.com/en/trade/spot/amznb-usdt?utm_source=newsletter&utm_medium=email&utm_campaign=spot_listing_amznb",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://bitdelta.com/en/trade/spot/googlb-usdt?utm_source=newsletter&utm_medium=email&utm_campaign=spot_listing_googlb",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://bitdelta.com/en/trade/spot/nvdab-usdt?utm_source=newsletter&utm_medium=email&utm_campaign=spot_listing_nvdab",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://bitdelta.com/en/trade/spot/tslab-usdt?utm_source=newsletter&utm_medium=email&utm_campaign=spot_listing_tslab",
+    "error": "HTTP Error 429: Too Many Requests"
+  },
+  {
+    "url": "https://coinmarketcap.com/exchanges/bitdelta/",
+    "http_status": 200,
+    "final_url": "https://coinmarketcap.com/exchanges/bitdelta/"
+  },
+  {
+    "url": "https://help.bitdelta.com/hc/en-us",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://t.me/BitDelta_Official",
+    "http_status": 200,
+    "final_url": "https://t.me/BitDelta_Official"
+  },
+  {
+    "url": "https://www.coingecko.com/en/exchanges/bitdelta",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://www.facebook.com/bitdelta/",
+    "http_status": 200,
+    "final_url": "https://www.facebook.com/bitdelta/"
+  },
+  {
+    "url": "https://www.instagram.com/bitdelta_com/",
+    "http_status": 200,
+    "final_url": "https://www.instagram.com/bitdelta_com/"
+  },
+  {
+    "url": "https://www.linkedin.com/company/bitdelta/",
+    "http_status": 200,
+    "final_url": "https://www.linkedin.com/company/bitdelta/"
+  },
+  {
+    "url": "https://www.youtube.com/@Bitdelta",
+    "http_status": 200,
+    "final_url": "https://www.youtube.com/@Bitdelta"
+  },
+  {
+    "url": "https://x.com/bitdelta",
+    "http_status": 200,
+    "final_url": "https://x.com/bitdelta"
+  },
+  {
+    "url": "https://x.com/bitdelta/status/2132808003606937974",
+    "http_status": 200,
+    "final_url": "https://x.com/bitdelta/status/2132808003606937974"
+  },
+  {
+    "url": "mailto:support@bitdelta.com",
+    "status": "mail link; delivery not tested"
+  }
+]
