@@ -1,0 +1,259 @@
+[
+  {
+    "file": "bitway.png",
+    "width": 1160,
+    "height": 1355,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "5aa8a043e88c48e6af5081b57db0347b3c001ae0aa61bd7feccceb1288cc0c3b"
+  },
+  {
+    "file": "bnb.png",
+    "width": 1159,
+    "height": 1358,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "50757c5de9fec44a4b58f8f143ab8dd6a53e25419e890e2eb9df87cf67c4e869"
+  },
+  {
+    "file": "btc.png",
+    "width": 1159,
+    "height": 1358,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "e941cd29a21bf3158eae3965dc9d3385c3961d4ada3cce0145f767221d704be7"
+  },
+  {
+    "file": "calendar.png",
+    "width": 364,
+    "height": 404,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "9af6f2d58b4da3910fc489778c2d0ed12e0e08f5709b3833bdf40141ce949611"
+  },
+  {
+    "file": "closing.png",
+    "width": 1120,
+    "height": 343,
+    "alpha_range": [
+      255,
+      255
+    ],
+    "sha256": "fe0bdb9bfe24d6bdc22b812f72926b3511fd941e4b3ca86727248353680c038f"
+  },
+  {
+    "file": "eth.png",
+    "width": 1159,
+    "height": 1358,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "42446452fa0fb674f6bc358f4030cc7a15836382eed9e43a57b6842377103907"
+  },
+  {
+    "file": "frax.png",
+    "width": 1160,
+    "height": 1355,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "3d4194ab56b323105afec92f63c6c61510713b1dace0a034373a15c4d1c62339"
+  },
+  {
+    "file": "hero-art.png",
+    "width": 643,
+    "height": 406,
+    "alpha_range": [
+      255,
+      255
+    ],
+    "sha256": "ba38bda8f12298f1caef5c478b32a144893882b9cfae328c39b19813b6a039f7"
+  },
+  {
+    "file": "hero.png",
+    "width": 1200,
+    "height": 406,
+    "alpha_range": [
+      255,
+      255
+    ],
+    "sha256": "c473de54cb153f9525e5d9fd6ebdd7f45bf8b1ef7b13b9f6b40c06fd46a46b79"
+  },
+  {
+    "file": "icnt.png",
+    "width": 1160,
+    "height": 1355,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "533010aeddf066116a1f61e875c5ff6a5425d46e10910c8db6b4aef812e1db0f"
+  },
+  {
+    "file": "listing.png",
+    "width": 500,
+    "height": 488,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "1a1530c3027974d2247e5e1bfd0f5f0fad663c4e32c59c58faf8b352c3873e05"
+  },
+  {
+    "file": "logo.png",
+    "width": 275,
+    "height": 48,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "244a7342c5aed721cebf4b5909a6fafaea1f403d32a1e660e2812e4520d36df2"
+  },
+  {
+    "file": "post.png",
+    "width": 1080,
+    "height": 1350,
+    "alpha_range": null,
+    "sha256": "fc0c4e1a2bfd34e261a11a2bbe7d19a88b895fe96c70e90c45b0ffe911ef9146"
+  },
+  {
+    "file": "social0.png",
+    "width": 23,
+    "height": 23,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "9cf9c99e3fada04d9e07f7697bb919b3241491b7ac8ffa79e885a107b5ae9fa7"
+  },
+  {
+    "file": "social1.png",
+    "width": 23,
+    "height": 23,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "107c7e07f30b461886ced45ed526a18737ff1d04e5c9465be02a71a02dcb8ae0"
+  },
+  {
+    "file": "social2.png",
+    "width": 23,
+    "height": 23,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "55560a37e14b03c696d1f2fbac57c20e0ac9b4d6f9961179d44f05453faf3519"
+  },
+  {
+    "file": "social3.png",
+    "width": 23,
+    "height": 23,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "181798c3967eff3a6d414fd19fd93c158cd90572fe984b3055c1eb3af8a641a4"
+  },
+  {
+    "file": "social4.png",
+    "width": 23,
+    "height": 23,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "dc6a24d3e69554ffddc493093f3f9eb65556ca2743a93828a2d6c20a5e2fc376"
+  },
+  {
+    "file": "social5.png",
+    "width": 23,
+    "height": 23,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "afa427fdf0fd2dae48a944111695b8ac737cc4cb2161c3a9a71f252a847d1674"
+  },
+  {
+    "file": "social6.png",
+    "width": 40,
+    "height": 40,
+    "alpha_range": [
+      0,
+      128
+    ],
+    "sha256": "6d4db9ccc5a59bc0173e3f65b177578fc7d6c1942396008a196181f49fb96fd0"
+  },
+  {
+    "file": "social7.png",
+    "width": 40,
+    "height": 40,
+    "alpha_range": [
+      0,
+      128
+    ],
+    "sha256": "233b6526c7578689444fe3534e611b3ba79f1cd30ea30681f7d01786ab27402f"
+  },
+  {
+    "file": "story.png",
+    "width": 427,
+    "height": 698,
+    "alpha_range": [
+      255,
+      255
+    ],
+    "sha256": "650a60154c3e677cfa25ce34c8d960af5f1e859e70256565f86f57a40e332fd1"
+  },
+  {
+    "file": "support.png",
+    "width": 2240,
+    "height": 552,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "f63acad1b774bafee521d2bb39c9aaede1836654e0dfd94a723dfddcfe7f2491"
+  },
+  {
+    "file": "venom.png",
+    "width": 1160,
+    "height": 1355,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "ae0d85898a50bf58ed89d40598987ee55758451e2539ddc8274cdea07b2c8c08"
+  },
+  {
+    "file": "watermark.png",
+    "width": 1200,
+    "height": 152,
+    "alpha_range": [
+      0,
+      128
+    ],
+    "sha256": "4a85edb1efd4f7ba81d5f2dcb929c07f7a79b1cc43272a006176b054d35e1b4c"
+  },
+  {
+    "file": "xrp.png",
+    "width": 1159,
+    "height": 1358,
+    "alpha_range": [
+      0,
+      255
+    ],
+    "sha256": "605306d0c63fa88de50e72bfdcad0bbe1e35e556cd5c31202b6ce62a02f296e8"
+  }
+]
