@@ -1,0 +1,196 @@
+
+
+BitDelta Global Week | 18–24 December 2026
+
+BitDelta Global
+
+Week
+
+18 - 24 DECEMBER, 2026
+
+Crypto moves. Market insights. What's next.
+
+Crypto markets staged a recovery this week, with Bitcoin moving back above $47,000 and major altcoins recording positive seven-day performance. The rebound follows a difficult period for digital assets, as concerns around monetary policy, institutional positioning and quantum-related security risks continue to influence sentiment.
+
+Meanwhile, developers are advancing discussions around post-quantum security, while activity across selected altcoins is bringing fresh attention to the wider market.
+
+Here's your weekly catch-up.
+
+01.
+CRYPTO MOVERS OF THE WEEK
+
+TOP 10 COINS
+
+Bitcoin (BTC)
+
+$ 48,183
+↑ 6.37%
+
+Bitcoin extended its recovery above $48,000, reflecting improved sentiment across the wider crypto market.
+
+Ethereum (ETH)
+
+$ 1,567
+↑ 11.39%
+
+Ether outperformed Bitcoin over the week as buying interest returned to major digital assets.
+
+BNB
+
+$ 462.44
+↑ 6.53%
+
+BNB advanced alongside the broader market recovery, recording a positive weekly performance.
+
+XRP
+
+$ 0.7885
+↑ 4.62%
+
+XRP gained over the week as sentiment improved across large-cap cryptocurrencies.
+
+TOP 100 COINS
+
+World Coin (WLD)
+
+$ 0.2594
+↑ 32.33%
+
+Worldcoin is a digital identity and financial network built around World ID and its associated ecosystem. WLD recorded a notable weekly gain.
+
+Starknet (STRK)
+
+$ 0.0541
+↑ 43.88%
+
+Starknet is a Layer 2 scaling network for Ethereum that uses zero-knowledge technology to support faster and more efficient transactions. Its token recorded a strong weekly rally.
+
+Venice Token (VVV)
+
+$ 32.37
+↑ 27.69%
+
+Venice Token powers the Venice AI ecosystem, which provides access to AI tools and services. The token maintained strong positive momentum over the week.
+
+Ethena (ENA)
+
+$ 0.1259
+↑ 17.23%
+
+Ethena is a synthetic dollar protocol built on Ethereum, with ENA serving as its governance token. It recorded a positive weekly move.
+
+Market snapshot: 24 December 2026, 10:04 UTC (11:04 CET). Data sources: CoinDesk CC, CoinPaprika and CoinGecko. Major coins and selected Top 100 movers have slightly different source update times on 24 December 2026. Seven-day changes are source-reported figures. Prices are indicative and may vary across exchanges.
+
+02.
+THE BIG STORY
+
+Bitcoin’s quantum security debate gains momentum
+
+Quantum computing has become an increasingly important topic across the crypto industry, with developers and researchers examining how future advances could affect the cryptographic systems that secure digital assets.
+
+On 18 December, Bitcoin developers published a revised post-quantum upgrade proposal known as Waystone. The updated proposal followed community feedback and removed a previously proposed mechanism that would have disabled certain signature paths if existing cryptography were compromised.
+
+The discussion reflects a broader industry focus on preparing blockchain networks for potential future security challenges.
+
+Ethereum researchers and developers are also examining post-quantum security as part of the network's longer-term development priorities.
+
+Why it matters
+
+Network security
+Blockchain networks rely on cryptographic systems to secure transactions and wallets. Future upgrades may be required to address emerging security risks.
+
+Developer coordination
+Any major cryptographic transition requires research, testing and broad agreement across developers, infrastructure providers and users.
+
+Institutional confidence
+Security standards remain an important consideration for institutions assessing digital-asset infrastructure and long-term adoption.
+
+What to watch
+
+• Further updates to Bitcoin's Waystone proposal.
+
+• Ethereum's post-quantum security research.
+
+• Industry discussions around quantum-resistant cryptography.
+
+• Potential implications for older wallets and exposed public keys.
+
+03.
+FRESH ON BITDELTA
+
+4 New Spot Trading Pairs. Now Live.
+
+Four new trading pairs have joined BitDelta's spot markets. Explore the latest additions:
+
+SENSO/USDT
+
+SLP/USDT
+
+RARI/USDT
+
+TWT/USDT
+
+Discover the new pairs and explore more crypto markets on BitDelta.
+
+Explore Crypto Markets
+
+Chat with us
+
+04.
+WHAT'S NEXT?
+
+29 December | Tuesday | 14:00 UTC
+
+US Case-Shiller Home Price Index
+
+The latest home-price data will provide insight into US housing-market conditions and broader economic activity.
+
+30 December | Wednesday | 08:00 UTC
+
+Spain Flash HICP Inflation
+
+The preliminary inflation reading will offer an early indication of price developments in the euro area ahead of wider regional data.
+
+19:00 UTC
+
+Federal Reserver FOMC Meeting Minutes
+
+The minutes from the Federal Reserve's December meeting will provide further detail on policymakers' discussions, economic assessments and interest-rate outlook.
+
+31 December | Thursday | 13:30 UTC
+
+US Initial Jobless Claims
+
+Weekly unemployment claims will provide an update on US labour-market conditions as markets approach the end of the year.
+
+01 January | Friday
+
+New Year’s Day | Global Market Holiday
+
+Major financial markets will be closed for the New Year holiday. Trading schedules and liquidity conditions may be affected around the holiday period.
+
+Disclaimer: Event dates, release times and schedules are subject to change. Information is provided for general informational purposes only and should not be considered financial or investment advice. Refer to official sources for the latest updates.
+
+05.
+Post of the week
+
+Doctor Doom is fictional. FOMO is a real trading risk.
+
+Market hype can make impulsive decisions tempting. Stick to your trading strategy, not the noise.
+
+A quick reminder to keep emotions out of your trading decisions.
+
+Read the post
+
+Stay informed. Keep exploring. Catch the next move.
+
+Explore crypto markets
+
+In case of any queries, please contact our 24/7 Chat Support or email us at support@bitdelta.com.
+
+Virtual assets are highly volatile and may result in the loss of all or part of an investment. Virtual assets may also be illiquid, difficult to transfer, and may not be suitable for all investors.
+
+Kindly note: Please be aware of phishing sites and always make sure you are visiting the official bitdelta.com website when entering sensitive data. You have received this email as a registered user of bitdelta.com
+
+© 2026 BitDelta. All rights reserved.
+
