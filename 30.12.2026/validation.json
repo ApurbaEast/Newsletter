@@ -1,0 +1,24 @@
+{
+  "frame": "259:76",
+  "source_copy_audit": "PASS",
+  "unique_destinations_preserved": 17,
+  "html_widths_checked": [
+    320,
+    393,
+    414,
+    800
+  ],
+  "amp_widths_checked": [
+    320,
+    393,
+    414,
+    800
+  ],
+  "horizontal_overflow": false,
+  "all_images_nonzero": true,
+  "mobile_footer_logo_and_social_left": 20,
+  "amp_status": "PASS",
+  "amp_errors": 0,
+  "real_inbox_tested": false,
+  "assets_uploaded": false
+}

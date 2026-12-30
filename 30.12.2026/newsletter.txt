@@ -1,0 +1,196 @@
+
+
+BitDelta Global Week | 25–30 December 2026
+
+BitDelta Global
+
+Week
+
+25 - 30 DECEMBER, 2026
+
+Crypto moves. Market insights. What's next.
+
+Crypto markets are closing the year with mixed momentum. Bitcoin is holding near $48,600, Ethereum and BNB have posted modest weekly gains, and XRP remains under pressure. Zcash and selected altcoins have recorded stronger advances.
+
+Meanwhile, quantum computing has become a growing topic in Bitcoin's long-term security discussions, bringing renewed attention to the technology underpinning digital assets.
+
+Here's your weekly catch-up.
+
+01.
+CRYPTO MOVERS OF THE WEEK
+
+TOP 10 COINS
+
+Bitcoin (BTC)
+
+$ 48,608
+↑ 3.35%
+
+Bitcoin remained close to $48,600 as the market assessed year-end liquidity, institutional positioning and growing discussion around quantum-related security risks.
+
+Ethereum (ETH)
+
+$ 1,574
+↑ 3.34%
+
+Ether recorded a modest weekly gain as activity across the Ethereum ecosystem and wider market sentiment remained in focus.
+
+BNB
+
+$ 459.12
+↑ 2.16%
+
+BNB advanced over the week, maintaining positive momentum alongside several large-cap cryptocurrencies.
+
+XRP
+
+$ 0.7567
+↓ 1.28%
+
+XRP slipped over the seven-day period, underperforming several major digital assets as the market remained selective.
+
+TOP 100 COINS
+
+PUMP.FUN (PUMP)
+
+$ 0.00344081
+↑ 35.81%
+
+PUMP is the native token of Pump.fun, a platform that enables users to create and trade tokens on Solana. It recorded one of the strongest weekly gains among the tracked Top 100 assets.
+
+ZCASH (ZEC)
+
+$ 946.90
+↑ 31.76%
+
+Zcash is a privacy-focused cryptocurrency that uses zero-knowledge cryptography to support shielded transactions. Its token recorded a strong weekly advance.
+
+Venice Token (VVV)
+
+$ 36.22
+↑ 22.77%
+
+VVV powers the Venice AI ecosystem, which provides access to AI tools and services. The token continued to post positive weekly performance.
+
+CANTON (CC)
+
+$ 0.0976
+↑ 20.46%
+
+Canton is a blockchain network designed for institutional finance, enabling privacy-enabled applications and interoperability across financial markets. Its native token recorded a notable weekly gain.
+
+Market snapshot: 30 December 2026, 07:51 UTC. Prices are in USD. Seven-day percentage changes are from the same recorded market snapshot. Data covers tracked cryptocurrencies ranked by market capitalisation. Prices are indicative and may vary across exchanges.
+
+02.
+THE BIG STORY
+
+Quantum Computing Puts Crypto’s Long-Term Security In Focus
+
+Quantum computing is becoming a significant topic in the digital-asset industry as developers examine how future advances could affect the cryptographic systems that secure blockchain networks.
+
+Bitcoin developers are discussing post-quantum upgrade proposals designed to prepare the network for potential future security challenges. The discussions include how existing wallet structures and cryptographic signatures could be addressed through a future network upgrade.
+
+Ethereum developers are also examining post-quantum security as part of the network's longer-term technical roadmap.
+
+The subject has gained attention as researchers assess the potential capabilities of quantum systems and the time required to develop practical, large-scale machines.
+
+Why it matters
+
+Wallet security
+Blockchain wallets rely on cryptographic methods to protect access to digital assets. Future developments may require changes to existing security mechanisms.
+
+Network upgrades
+A transition towards quantum-resistant cryptography would require extensive testing, developer coordination and community participation.
+
+Institutional confidence
+Security and infrastructure resilience remain important considerations for institutions evaluating long-term digital-asset adoption.
+
+What to watch
+
+• Further developments in Bitcoin's post-quantum proposals.
+
+• Ethereum's post-quantum research and technical roadmap.
+
+• Industry discussions around quantum-resistant cryptography.
+
+• Updates from blockchain developers and security researchers.
+
+03.
+FRESH ON BITDELTA
+
+4 New Spot Trading Pairs. Now Live.
+
+Four new trading pairs have joined BitDelta's spot markets. Explore the latest additions:
+
+SENSO/USDT
+
+SLP/USDT
+
+RARI/USDT
+
+TWT/USDT
+
+Discover the new pairs and explore more crypto markets on BitDelta.
+
+Explore Crypto Markets
+
+Chat with us
+
+04.
+WHAT'S NEXT?
+
+04 January | Monday | 15:00 UTC
+
+US Construction Spending
+
+The latest construction spending figures will provide insight into activity across the US property and infrastructure sectors.
+
+05 January | Tuesday | 15:00 UTC
+
+US Jolts Job Openings
+
+The Job Openings and Labor Turnover Survey will provide an update on US labour demand, vacancies and hiring activity.
+
+06 January | Wednesday | 13:15 UTC
+
+US ADP Employment Report
+
+The private-sector employment report will offer an early indication of labour-market conditions ahead of the official US jobs report.
+
+07 January | Thursday | 15:00 UTC
+
+US ISM Services PMI
+
+The services-sector reading will provide insight into business activity, employment and price pressures across the US economy.
+
+08 January | Friday | 13:30 UTC
+
+US Non Farm Payrolls
+
+The December employment report will provide key information on job creation, unemployment and wage growth. The release may influence expectations for Federal Reserve policy.
+
+Disclaimer: Event dates, release times and schedules are subject to change. Information is provided for general informational purposes only and should not be considered financial or investment advice. Refer to official sources for the latest updates.
+
+05.
+Post of the week
+
+Strong January. Quiet Rest Of The Year?
+
+Our latest trading journal looks at the gap between January trading activity and the quieter months that follow. Who's actually keeping their trading goals alive in 2027?
+
+A timely reminder to stay consistent with your trading strategy throughout the year.
+
+Read the post
+
+Stay informed. Keep exploring. Catch the next move.
+
+Explore crypto markets
+
+In case of any queries, please contact our 24/7 Chat Support or email us at support@bitdelta.com.
+
+Virtual assets are highly volatile and may result in the loss of all or part of an investment. Virtual assets may also be illiquid, difficult to transfer, and may not be suitable for all investors.
+
+Kindly note: Please be aware of phishing sites and always make sure you are visiting the official bitdelta.com website when entering sensitive data. You have received this email as a registered user of bitdelta.com
+
+© 2026 BitDelta. All rights reserved.
+
